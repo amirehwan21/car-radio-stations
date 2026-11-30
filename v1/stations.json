@@ -2,7 +2,7 @@
  "schema": 1,
  "version": 5,
  "generated_at": "2026-11-23T00:37:42Z",
- "checked_at": "2026-11-23T00:37:42Z",
+ "checked_at": "2026-11-30T01:50:50Z",
  "min_app_version": 1,
  "default_favourites": [
   "era-fm",
@@ -47,7 +47,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -72,7 +72,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -96,7 +96,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -120,7 +120,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -145,7 +145,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -170,7 +170,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -194,7 +194,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -219,7 +219,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -243,7 +243,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -267,7 +267,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -292,7 +292,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -317,7 +317,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -339,10 +339,10 @@
    "votes": 851,
    "uuid": "b6453f76-5883-4283-bcf0-e43333bb554b",
    "fm": null,
-   "status": "failing",
+   "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-16",
-   "fail_count": 1
+   "last_ok": "2026-11-30",
+   "fail_count": 0
   },
   {
    "id": "dunia-muzik-fm",
@@ -365,7 +365,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -390,7 +390,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -414,7 +414,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -438,7 +438,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -462,7 +462,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -488,7 +488,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -513,7 +513,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -538,7 +538,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -562,7 +562,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -586,7 +586,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -610,7 +610,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -634,7 +634,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -659,7 +659,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -684,7 +684,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -709,7 +709,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -734,7 +734,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -758,7 +758,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -783,7 +783,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -807,7 +807,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -831,7 +831,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -855,7 +855,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -879,7 +879,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -903,7 +903,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -925,10 +925,10 @@
    "votes": 139,
    "uuid": "e1d537bc-cf3d-4ddd-838e-cc24de2da2c3",
    "fm": null,
-   "status": "ok",
+   "status": "failing",
    "hidden": false,
    "last_ok": "2026-11-23",
-   "fail_count": 0
+   "fail_count": 1
   },
   {
    "id": "pbn-radio-nurani",
@@ -951,7 +951,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -975,7 +975,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -999,7 +999,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1023,7 +1023,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1047,7 +1047,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1071,7 +1071,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1095,7 +1095,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1119,7 +1119,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1143,7 +1143,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1168,7 +1168,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1192,7 +1192,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1217,7 +1217,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1242,7 +1242,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1266,7 +1266,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1291,7 +1291,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1316,7 +1316,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1340,7 +1340,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1365,7 +1365,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1389,7 +1389,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1415,7 +1415,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1439,7 +1439,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1463,7 +1463,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1487,7 +1487,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1511,7 +1511,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1535,7 +1535,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1559,7 +1559,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1583,7 +1583,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1607,7 +1607,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1632,7 +1632,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1656,7 +1656,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1681,7 +1681,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1705,7 +1705,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1729,7 +1729,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1753,7 +1753,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1777,7 +1777,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1801,7 +1801,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1825,7 +1825,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1849,7 +1849,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1873,7 +1873,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1897,7 +1897,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1921,7 +1921,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1945,7 +1945,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1969,7 +1969,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -1993,7 +1993,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2017,7 +2017,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2042,7 +2042,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2067,7 +2067,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2092,7 +2092,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2116,7 +2116,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2141,7 +2141,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2165,7 +2165,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   },
   {
@@ -2189,7 +2189,7 @@
    "fm": null,
    "status": "ok",
    "hidden": false,
-   "last_ok": "2026-11-23",
+   "last_ok": "2026-11-30",
    "fail_count": 0
   }
  ]
